@@ -1,3 +1,7 @@
+> ⚠️ **项目状态：已停止（2026-12-14，北京时间）**
+> 本项目已按负责人决定停止运营：每日 X 雷达刷新、每周品牌短报、品牌扩充、见面礼竞品对比、供应商侧更新均已暂停，数据最后更新于 2026-12-13（`data/radar/x_snapshot_2026-12-13.json`）。站点保留现状，不再更新；仓库保留作存档，如需恢复另行通知。
+> **Status: stopped (2026-12-14).** All scheduled radar refreshes and weekly reports are paused. Last data: 2026-12-13. The site and repo stay online as an archive.
+
 # nusantara-brand-os
 Brand Landing OS for Indonesia · 食品 · 服装 · 新零食 · 快消
 # 🇮🇩 Nusantara Brand OS
